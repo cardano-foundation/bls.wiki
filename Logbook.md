@@ -1,3 +1,12 @@
+## Week 19 Jan 2026 - 25 Jan 2026
+
+- refining and polishing all content and math formulas 
+- adding sage file with bls12-381 definitions to be loaded with pairing helper
+- demonstrating usage of the pairing primitive in the context of signing and verification in `Sagemath`
+- demonstrating aggregate signature case in `Sagemath`
+- demonstrating aggregate public key case in `Sagemath`
+- adding proper standard reference and text and start working on golden data of the components
+
 ## Week 12 Jan 2026 - 18 Jan 2026
 
 - creating the repo and adding overview documentation
