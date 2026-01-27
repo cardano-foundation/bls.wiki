@@ -1,3 +1,8 @@
+## Week 26 Jan 2026 - 31 Jan 2026
+
+- adding bls12-381 curve standard for reference: draft-irtf-cfrg-pairing-friendly-curves-12
+- detailed bls12-381 curve parameter comparison of `Sagemath` impl with the standard
+
 ## Week 19 Jan 2026 - 25 Jan 2026
 
 - refining and polishing all content and math formulas 
