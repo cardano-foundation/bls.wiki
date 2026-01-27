@@ -1,9 +1,9 @@
-## Week 26 Jan 2026 - 31 Jan 2026
+### Week: 26 Jan 2026 - 31 Jan 2026
 
 - adding bls12-381 curve standard for reference: draft-irtf-cfrg-pairing-friendly-curves-12
 - detailed bls12-381 curve parameter comparison of `Sagemath` impl with the standard
 
-## Week 19 Jan 2026 - 25 Jan 2026
+### Week: 19 Jan 2026 - 25 Jan 2026
 
 - refining and polishing all content and math formulas 
 - adding sage file with bls12-381 definitions to be loaded with pairing helper
@@ -12,7 +12,7 @@
 - demonstrating aggregate public key case in `Sagemath`
 - adding proper standard reference and text and start working on golden data of the components
 
-## Week 12 Jan 2026 - 18 Jan 2026
+### Week: 12 Jan 2026 - 18 Jan 2026
 
 - creating the repo and adding overview documentation
 - adding running instructions in `SageMath`
