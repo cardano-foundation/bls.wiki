@@ -1,3 +1,12 @@
+### Week: 9 Feb - 15 Feb 2026
+
+- motivating the author to update https://github.com/ilap/bls 
+- adding aiken examples of using https://github.com/ilap/bls in aiken dir
+- showing both signature and public keys aggregation cases
+- exemplifying vulnerability when using basic bls version
+- showing that augmented bls addresses the vulnerabilities present in basic version
+- raising https://github.com/ilap/bls/issues/4
+
 ### Week: 26 Jan 2026 - 31 Jan 2026
 
 - adding bls12-381 curve standard for reference: draft-irtf-cfrg-pairing-friendly-curves-12
