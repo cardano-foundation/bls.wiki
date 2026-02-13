@@ -7,7 +7,7 @@
 - showing that augmented bls addresses the vulnerabilities present in basic version
 - raising https://github.com/ilap/bls/issues/4
 - raising https://github.com/ilap/bls/issues/5
-- Adding more examples for augmented and pop
+- Adding more examples for augmented and pop in aiken use case project
 
 ### Week: 26 Jan 2026 - 31 Jan 2026
 
