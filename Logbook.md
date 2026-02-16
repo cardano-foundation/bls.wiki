@@ -1,3 +1,8 @@
+### Week: 16 Feb - 23 Feb 2026
+
+- bumping use case to api breaking 0.4.0 release of https://github.com/ilap/bls 
+- raising https://github.com/ilap/bls/issues/6
+
 ### Week: 9 Feb - 15 Feb 2026
 
 - motivating the author to update https://github.com/ilap/bls 
