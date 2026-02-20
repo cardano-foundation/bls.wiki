@@ -2,6 +2,11 @@
 
 - bumping use case to api breaking 0.4.0 release of https://github.com/ilap/bls 
 - raising https://github.com/ilap/bls/issues/6
+- as in `0.4.0` publickey aggregation was removed as it is not contained in bls standard, `publickey-aggregation-case` project is added in `aiken` directory.
+  It contains `aggregate_publickeys` and `aggregate_publickkeys_verify` along with `PublicKeyAggregated` defined that work with
+  `0.4.0` release of ilap/bls
+- revamping of all docs in the aftermath of `0.4.0` many breaking changes
+- adding many examples of usage `bls_extra` lib defined in `publickey-aggregation-case` with `ilap/bls` 
 
 ### Week: 9 Feb - 15 Feb 2026
 
