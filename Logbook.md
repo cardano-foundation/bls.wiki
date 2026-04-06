@@ -1,3 +1,7 @@
+### Week 6 Apr - 12 Apr 2026
+
+- implement `keys_from_secret` for VRF Aiken implementation
+
 ### Week 16 Mar - 22 Mar 2026
 
 - make `publickey-aggregation-case` project work correctly in the end. It contains `aggregate_publickeys` and `aggregate_publickey_verify` methods cleaned and using `PublicKeyAggregated` that work with the latest 0.4.0 release of `ilap/bls`. It was shown how it works with Basic BLS mode, why it cannot work practically with `Aug` and `Pop` mode. Also rogue case was demonstrated.
