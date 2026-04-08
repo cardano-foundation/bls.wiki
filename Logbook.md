@@ -1,6 +1,7 @@
 ### Week 6 Apr - 12 Apr 2026
 
 - implement `keys_from_secret`, `encode_to_curve`, `point_to_string`, `nonce_generation`, `challenge_generation` and `prove` function using them all for VRF Aiken implementation
+- implement `decode_proof` and `proof_to_hash` function using them all for VRF Aiken implementation
 
 ### Week 16 Mar - 22 Mar 2026
 
