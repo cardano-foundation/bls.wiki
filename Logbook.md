@@ -3,6 +3,12 @@
 - implement `keys_from_secret`, `encode_to_curve`, `point_to_string`, `nonce_generation`, `challenge_generation` and `prove` functions using them all for VRF Aiken implementation
 - implement `decode_proof` and `proof_to_hash` functions using them all for VRF Aiken implementation
 - implement `validate_key` and `verify` functions using them all for VRF Aiken implementation
+- showing example full-path VRF usage using lib primitives
+- updating README.md significantly
+- adding `Privacy-protected data structures` use case with test using VRF primitives
+- adding `Leader selection` use case with test using VRF primitives
+- adding `Proof of prior possession` use case with test using VRF primitives
+- adding `Non-interactive randomness` use case with test using VRF primitives
 
 ### Week 16 Mar - 22 Mar 2026
 
