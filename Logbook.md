@@ -1,6 +1,7 @@
 ### Week 20 Apr - 1 May 2026
 
 - adding `generate-seed`, cryptographic secure, with tests, cli, in `cli` 
+- adding `hkdf` according to RFC 5869 with tests, cli, in `cli` 
 
 
 ### Week 6 Apr - 12 Apr 2026
