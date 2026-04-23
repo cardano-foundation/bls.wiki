@@ -1,3 +1,8 @@
+### Week 20 Apr - 1 May 2026
+
+- adding `generate-seed`, cryptographic secure, with tests, cli, in `cli` 
+
+
 ### Week 6 Apr - 12 Apr 2026
 
 - implement `keys_from_secret`, `encode_to_curve`, `point_to_string`, `nonce_generation`, `challenge_generation` and `prove` functions using them all for VRF Aiken implementation
