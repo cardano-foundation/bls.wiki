@@ -2,7 +2,12 @@
 
 - adding `generate-seed`, cryptographic secure, with tests, cli, in `cli` 
 - adding `hkdf` according to RFC 5869 with tests, cli, in `cli` 
-
+- adding `pk` public key from sk in `cli` 
+- adding `scalar` in `cli` 
+- adding `sig` signature in `cli` 
+- adding `verify` in `cli` 
+- polish 'help' to be AI agentic friendly
+- add property testing and polish docs
 
 ### Week 6 Apr - 12 Apr 2026
 
