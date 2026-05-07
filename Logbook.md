@@ -4,6 +4,14 @@
 - adding cli-aiken interoperability tests for `sk_to_scalar`
 - adding cli-aiken interoperability tests for `sk_to_pk`
 - adding cli-aiken interoperability tests for `hash_to_group`
+- add cli command `mul` for scalar multiplication for both groups
+- adding cli-aiken interoperability tests for `scalar_mul`
+- add cli command `add` for point addition for both groups
+- adding cli-aiken interoperability tests for `point_add`
+- add cli commnad `compress` for point compression for both groups
+- adding cli-aiken interoperability tests for `compress`
+- add cli commnad `uncompress` for point uncompression for both groups
+- adding cli-aiken interoperability tests for `uncompress`
 
 ### Week 20 Apr - 1 May 2026
 
