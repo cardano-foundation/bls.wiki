@@ -1,9 +1,9 @@
 ### Week 4 May - 10 May 2026
 
 - updating to aiken stdlib 3.1.0 in all aiken projects
-- adding cli-aiken interoperability tests for 'sk_to_scalar'
-- adding cli-aiken interoperability tests for 'sk_to_pk'
-- adding cli-aiken interoperability tests for 'hash_to_group'
+- adding cli-aiken interoperability tests for `sk_to_scalar`
+- adding cli-aiken interoperability tests for `sk_to_pk`
+- adding cli-aiken interoperability tests for `hash_to_group`
 
 ### Week 20 Apr - 1 May 2026
 
