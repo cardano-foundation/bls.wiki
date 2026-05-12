@@ -1,3 +1,8 @@
+### Week 11 May - 18 May 2026
+
+- polishing `help` command
+- correcting the README.md and link the cli project correctly
+
 ### Week 4 May - 10 May 2026
 
 - updating to aiken stdlib 3.1.0 in all aiken projects
