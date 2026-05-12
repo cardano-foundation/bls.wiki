@@ -2,6 +2,8 @@
 
 - polishing `help` command
 - correcting the README.md and link the cli project correctly
+- add identity and generator with description working for point in both groups
+- add linear equation example of G1 group and show easiest homomorphic data encryption therein 
 
 ### Week 4 May - 10 May 2026
 
