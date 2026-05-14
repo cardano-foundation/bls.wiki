@@ -4,6 +4,12 @@
 - correcting the README.md and link the cli project correctly
 - add identity and generator with description working for point in both groups
 - add linear equation example of G1 group and show easiest homomorphic data encryption therein 
+- add linear equation example of G2 group and show easiest homomorphic data encryption therein 
+- document the essence and usage of `compress`/`uncompress`
+- add `pairing` cmd with property and interoperable tests and docs
+- add nonlinear equation solving example using `pairing` cmd
+- add `neg` command with property and interoperability tests plus documentation 
+
 
 ### Week 4 May - 10 May 2026
 
