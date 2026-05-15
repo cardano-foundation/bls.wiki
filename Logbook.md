@@ -9,7 +9,8 @@
 - add `pairing` cmd with property and interoperable tests and docs
 - add nonlinear equation solving example using `pairing` cmd
 - add `neg` command with property and interoperability tests plus documentation 
-
+- add `div` command with tests
+- add `inv` command with tests
 
 ### Week 4 May - 10 May 2026
 
