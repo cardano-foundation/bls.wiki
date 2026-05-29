@@ -7,7 +7,7 @@
 - add mermaid based supportive figures
 - a new section on `Private UTxOs`
 - add property testing
-- add comparison of `G1` vs `G2` group usage for VRF 
+- add the detailed comparison of `G1` vs `G2` group usage in the context of VRF and rationale of the implementation choice 
 
 ### Week 11 May - 18 May 2026
 
