@@ -1,3 +1,14 @@
+### Week 24 May - 31 May 2026
+
+- Expand content and code examples on `Privacy-protected data structures` use case
+- Expand content and code examples on `Leader election` use case
+- Expand content and code examples on `Proof of prior possession` use case
+- Expand content and code examples on `Non-interactive randomness` use case
+- add mermaid based supportive figures
+- a new section on `Private UTxOs`
+- add property testing
+- add comparison of `G1` vs `G2` group usage for VRF 
+
 ### Week 11 May - 18 May 2026
 
 - polishing `help` command
