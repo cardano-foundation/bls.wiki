@@ -1,3 +1,10 @@
+### Week 1 June - 7 June 2026
+
+- add kdf aiken project
+- add aiken impl of pbkdf2 with testing
+- try pbkdf2 with different hash function implementations and compare them wrt resource consumption
+- document the usage and trade-offs between hash function usage
+
 ### Week 24 May - 31 May 2026
 
 - Expand content and code examples on `Privacy-protected data structures` use case
