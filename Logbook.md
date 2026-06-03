@@ -4,6 +4,11 @@
 - add aiken impl of pbkdf2 with testing
 - try pbkdf2 with different hash function implementations and compare them wrt resource consumption
 - document the usage and trade-offs between hash function usage
+- implement `extract`, `expand` and `hmac` for `hkdf`
+- add test vectors testing
+- compare `hkdf` and `pbkdf2` from the point of view of budget
+- explain why either `Argon2` or `Balloon` does not fit as on-chain solution
+- code reshuffling and better code reuse between two implementations 
 
 ### Week 24 May - 31 May 2026
 
