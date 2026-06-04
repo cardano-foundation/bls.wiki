@@ -9,6 +9,12 @@
 - compare `hkdf` and `pbkdf2` from the point of view of budget
 - explain why either `Argon2` or `Balloon` does not fit as on-chain solution
 - code reshuffling and better code reuse between two implementations 
+- add `gen_key_detail` and specialized `gen_key_hkdf` and `gen_key_pbkdf2`
+- add public key derivation from secret key 
+- BLS12-381 elliptic curve primitives used
+- property testing for key derivation
+- more hash function testing for hkdf
+- README.md polishing
 
 ### Week 24 May - 31 May 2026
 
