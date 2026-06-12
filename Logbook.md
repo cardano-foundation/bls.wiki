@@ -1,3 +1,12 @@
+### Week 8 June - 15 June 2026
+
+- working on article1.md publication advertising the power of Aiken's BLS12-381 primitives
+- BLS12-381 why it is interesting, how API looks like
+- BLS summary, practical part worth exposing
+- KDF summary, practical part worth exposing
+- VRF summary, practical part worth exposing
+- groth16 system and proofs 
+
 ### Week 1 June - 7 June 2026
 
 - add kdf aiken project
