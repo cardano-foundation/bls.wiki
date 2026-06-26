@@ -1,3 +1,7 @@
+### Week 22 June - 26 June 2026
+
+- Adding BBS part, with summary and examples in article1
+
 ### Week 8 June - 15 June 2026
 
 - working on article1.md publication advertising the power of Aiken's BLS12-381 primitives
