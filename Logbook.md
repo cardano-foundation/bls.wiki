@@ -1,4 +1,12 @@
-### Week 22 June - 26 June 2026
+### Week 30 June - 5 July 2026
+
+- Selective disclosure proper research
+- Citing academic survey paper
+- Looking at SUI confidentiality transfers
+- Looking at panther confidentiality capabilities 
+- Designing minimal demonstration using groth16 and decomposing flow
+
+### Week 22 June - 28 June 2026
 
 - Adding BBS part, with summary and examples in article1
 
