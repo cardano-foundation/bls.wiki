@@ -5,6 +5,10 @@
 - Looking at SUI confidentiality transfers
 - Looking at panther confidentiality capabilities 
 - Designing minimal demonstration using groth16 and decomposing flow
+- starting groth16-prover based on arkwork (rust-based)
+- add golden groth16 sage impl
+- decompose into steps that are to be compared in gorth16 impl and sage golden
+- first analysis of zeroj' groth16 impl 
 
 ### Week 22 June - 28 June 2026
 
