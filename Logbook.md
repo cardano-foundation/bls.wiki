@@ -1,3 +1,12 @@
+### Week 6 July - 12 July 2026
+
+- groth16 sage etalon simple circuit pencil calculations 
+- groth16-prover - dense monomial impl - rust and sage
+- groth16-prover - FFT impl - rust and sage
+- groth16-prover - FFT + Pippenger MSM impl - rust
+- groth16-prover - FFT + Pippenger MSM impl + circom adapter - rust
+- groth16-prover CLI
+
 ### Week 30 June - 5 July 2026
 
 - Selective disclosure proper research
