@@ -14,7 +14,6 @@
 - come up with MPC - phase 1
 - come up with MPC - phase 2
 - readjust whole documentation
-
 - polish article about BLS12-381, context/kdf disclaimer/etc
 
 ### Week 30 June - 5 July 2026
