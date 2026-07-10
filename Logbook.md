@@ -6,6 +6,16 @@
 - groth16-prover - FFT + Pippenger MSM impl - rust
 - groth16-prover - FFT + Pippenger MSM impl + circom adapter - rust
 - groth16-prover CLI
+- Aiken groth16 verifier 
+- propose cases/circuits to try
+- document the whole pipeline : circom + groth16-prover CLI + Aiken verfier
+- research MPC options
+- come up with MPC - phase 0
+- come up with MPC - phase 1
+- come up with MPC - phase 2
+- readjust whole documentation
+
+- polish article about BLS12-381, context/kdf disclaimer/etc
 
 ### Week 30 June - 5 July 2026
 
