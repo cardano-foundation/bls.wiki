@@ -1,3 +1,15 @@
+### Week 13 July - 20 July 2026
+
+- polishing BLS12-381 blogpost
+- adapting another groth16-prover optimizations and sketching plan for more
+- circuit for Blake2b224 preimage and analysis of it
+- circuit for Ed25519 verify and analysis of it
+- circuit for RangeProof, e2e testing and documentation
+- circuit for Poseidon preimage, e2e testing and documentation
+- circuit for CardanoKeyOwnership and analysis of feasibility of it
+- circuit for EdDSAJubJub, e2e testing and documentation
+- revamping of selective-disclosure documentation and plan
+
 ### Week 6 July - 12 July 2026
 
 - groth16 sage etalon simple circuit pencil calculations 
