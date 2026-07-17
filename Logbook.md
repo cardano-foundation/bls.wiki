@@ -9,6 +9,9 @@
 - circuit for CardanoKeyOwnership and analysis of feasibility of it
 - circuit for EdDSAJubJub, e2e testing and documentation
 - revamping of selective-disclosure documentation and plan
+- circuit for PoseidonMerkle, e2e testing and documentation
+- add benchmarks for all 5 groth16-prover implementations
+- take care of ptau in the context of testing
 
 ### Week 6 July - 12 July 2026
 
