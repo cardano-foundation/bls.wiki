@@ -1,3 +1,13 @@
+### Week 21 July - 27 July 2026
+
+- add sparse matrix based implementation for groth16 prover
+- re-take all already blocked cases
+- clean benchmarks
+- move forward zeroj audit
+- start 'ZKP from first principles' blogpost
+- clean and clarify documentation even more
+- enrich Step 3 in aiken/selective-disclosure
+
 ### Week 13 July - 20 July 2026
 
 - polishing BLS12-381 blogpost
