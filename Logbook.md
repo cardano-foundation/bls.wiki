@@ -1,6 +1,6 @@
 ### Week 28 July - 2 Aug 2026
 
-- add h-scalar based implementation (known as Impl 7 and invoked via `--h_scalar`) for groth16 prover
+- add *h-query scalar compression + parallel proof assembly* based implementation (known as Impl 7 and invoked via `--h_scalar`) for groth16 prover
 - Cardano ownership e2e (with Ed25519Verify) use case demonstrated along with cardano-addresses - start tutorial about this
 - take insights from F5 project
 - plan for Nova family inspired next impl
