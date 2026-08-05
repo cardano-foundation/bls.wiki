@@ -2,7 +2,7 @@
 
 - Nova implementation working
 - Randomized R1CS Test Fixtures
-- refining/revisiting groth16-prover cli ```help`` command
+- refining/revisiting groth16-prover cli ``--help`` command
 
 ### Week 28 July - 2 Aug 2026
 
