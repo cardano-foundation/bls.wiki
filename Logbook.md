@@ -1,3 +1,9 @@
+### Week 3 aug - 10 Aug 2026
+
+- Nova implementation working
+- Randomized R1CS Test Fixtures
+- refining/revisiting groth16-prover cli ```help`` command
+
 ### Week 28 July - 2 Aug 2026
 
 - add **h-query scalar compression + parallel proof assembly** based implementation (known as Impl 7 and invoked via `--h_scalar`) for groth16 prover
