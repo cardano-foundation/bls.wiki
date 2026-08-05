@@ -3,6 +3,7 @@
 - Nova implementation working
 - Randomized R1CS Test Fixtures
 - refining/revisiting groth16-prover cli ``--help`` command
+- add CardanoKeyOwnershipSMT
 
 ### Week 28 July - 2 Aug 2026
 
