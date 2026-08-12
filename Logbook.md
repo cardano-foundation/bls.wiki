@@ -1,10 +1,10 @@
 ### Week 11 aug - 18 Aug 2026
 
 - Nova NIFS implementation working
-- add groth16 and nova to clis and move nova-prover to separate crate
+- add `groth16` and `nova` to clis and move nova-prover to separate crate
 - add more benchmarks
 - create Post-Quantum CIP that will use provers from here (https://github.com/cardano-foundation/CIPs/pull/1242)
-- sketch first post-quantum prototype (Lova) being Nova derivative and that is lattice-based
+- sketch first post-quantum prototype (`Lova`) being Nova derivative and that is lattice-based
 - polishing ZKP tutorials that will end up as CF blog posts 
 
 ### Week 3 aug - 10 Aug 2026
