@@ -6,6 +6,7 @@
 - create Post-Quantum CIP that will use provers from here (https://github.com/cardano-foundation/CIPs/pull/1242)
 - sketch first post-quantum prototype (`Lova`) being Nova derivative and that is lattice-based
 - polishing ZKP tutorials that will end up as CF blog posts 
+- starting `lova` impl
 
 ### Week 3 aug - 10 Aug 2026
 
