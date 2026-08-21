@@ -1,4 +1,4 @@
-### Week 17 aug - 23 Aug 2026
+### Week 17 Aug - 23 Aug 2026
 
 - First working Lova implementation (lattice-based so quantum proof)
 - Add sumcheck compression to nova-prover
@@ -6,7 +6,7 @@
 - Add more testing, documentation, benchmarks and clean clis
 - Add VRF using ZKP nova prover pipeline
 
-### Week 11 aug - 16 Aug 2026
+### Week 11 Aug - 16 Aug 2026
 
 - Nova NIFS implementation working
 - add `groth16` and `nova` to clis and move nova-prover to separate crate
@@ -16,7 +16,7 @@
 - polishing ZKP tutorials that will end up as CF blog posts 
 - starting `lova` impl
 
-### Week 3 aug - 10 Aug 2026
+### Week 3 Aug - 10 Aug 2026
 
 - Nova implementation working
 - Randomized R1CS Test Fixtures
