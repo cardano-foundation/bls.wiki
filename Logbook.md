@@ -1,3 +1,9 @@
+### Week 30 Aug - 6 Sep 2026
+
+- predicate Proofs with Aiken (selective disclosure) - in both groth16 and nova-slim e2e
+- Twisted ElGamal Extension (selective disclosure) in both groth16 and nova-slim e2e
+- Privacy Pools & Shielded Transactions (selective disclosure) in both groth16 and nova-slim e2e
+
 ### Week 17 Aug - 23 Aug 2026
 
 - First working Lova implementation (lattice-based so quantum proof)
