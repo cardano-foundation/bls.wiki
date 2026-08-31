@@ -4,9 +4,10 @@
 - (Step 2) Twisted ElGamal Extension (selective disclosure) in both groth16 and nova-slim e2e
 - (Step 3) Privacy Pools & Shielded Transactions (selective disclosure) in both groth16 and nova-slim e2e
 - (Step 4) Compliant Shielded Transfer (Viewing-Key Auditor Reveal) in both groth16 and nova-slim e2e
+- (Step 5) Compliant shielded transfer with full auditor reveal (amount + address) in both groth16 and nova-slim e2e
 - clean and polish selective disclosure docs and make it more user friendly
 
-In both Step 3 and Step 4, the amount and the **address/identity are hidden**. Step 3 hides **identity + amount + transaction graph**. Step 4 hides the same, except the designated auditor (holding sk_audit) can **decrypt just the amount via the viewing key** — but not the **address/identity**
+In both Step 3, Step 4 and Step 5, the amount and the **address/identity are hidden**. Step 3 hides **identity + amount + transaction graph**. Step 4 hides the same, except the designated auditor (holding sk_audit) can **decrypt just the amount via the viewing key** — but not the **address/identity**. Step 5 hides the same, except the designated auditor (holding sk_audit) can **decrypt both amount and address**
 
 ### Week 17 Aug - 23 Aug 2026
 
