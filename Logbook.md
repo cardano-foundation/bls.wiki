@@ -5,6 +5,7 @@
 - Privacy Pools & Shielded Transactions (selective disclosure) in both groth16 and nova-slim e2e
 - Compliant Shielded Transfer (Viewing-Key Auditor Reveal) in both groth16 and nova-slim e2e
 - clean and polish selective disclosure docs and make it more user friendly
+In both Step 3 and Step 4, the amount and the **address/identity are hidden**. Step 3 hides **identity + amount + transaction graph**. Step 4 hides the same, except the designated auditor (holding sk_audit) can **decrypt just the amount via the viewing key** — but not the **address/identity**
 
 ### Week 17 Aug - 23 Aug 2026
 
