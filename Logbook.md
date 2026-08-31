@@ -1,8 +1,10 @@
-### Week 30 Aug - 6 Sep 2026
+### Week 31 Aug - 6 Sep 2026
 
 - predicate Proofs with Aiken (selective disclosure) - in both groth16 and nova-slim e2e
 - Twisted ElGamal Extension (selective disclosure) in both groth16 and nova-slim e2e
 - Privacy Pools & Shielded Transactions (selective disclosure) in both groth16 and nova-slim e2e
+- Compliant Shielded Transfer (Viewing-Key Auditor Reveal) in both groth16 and nova-slim e2e
+- clean and polish selective disclosure docs and make it more user friendly
 
 ### Week 17 Aug - 23 Aug 2026
 
