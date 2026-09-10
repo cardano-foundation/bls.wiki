@@ -1,3 +1,7 @@
+### Week 7 Sep - 14 Sep 2026
+
+- creating cardano key ownership circom's circuit, e2e, benchmarking for strong case
+
 ### Week 31 Aug - 6 Sep 2026
 
 - (Step 1) Predicate Proofs with Aiken (selective disclosure) - in both groth16 and nova-slim e2e
