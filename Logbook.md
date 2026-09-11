@@ -1,6 +1,8 @@
 ### Week 7 Sep - 14 Sep 2026
 
 - creating cardano key ownership circom's circuit, e2e, benchmarking for strong case
+- polished, checked once again every calculation, plus trim down ceremony part in zkp-from-fundamentals tutorial
+- update rust to version 2024 and checked everything with 1.98
 
 ### Week 31 Aug - 6 Sep 2026
 
