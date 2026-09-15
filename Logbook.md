@@ -1,4 +1,8 @@
-### Week 7 Sep - 14 Sep 2026
+### Week 14 Sep - 20 Sep 2026
+
+- creating second blogpost content - first complete, but rough version
+
+### Week 7 Sep - 13 Sep 2026
 
 - creating cardano key ownership circom's circuit, e2e, benchmarking for strong case
 - polished, checked once again every calculation, plus trim down ceremony part in zkp-from-fundamentals tutorial
