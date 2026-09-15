@@ -1,6 +1,6 @@
 ### Week 14 Sep - 20 Sep 2026
 
-- creating second blogpost content - first complete, but rough version
+- creating second blogpost content (practical groth16 and nova systems - optimizations and towards trustless system)- first complete, but rough version
 
 ### Week 7 Sep - 13 Sep 2026
 
