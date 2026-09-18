@@ -1,6 +1,9 @@
 ### Week 14 Sep - 20 Sep 2026
 
 - creating second blogpost content (practical groth16 and nova systems - optimizations and towards trustless system)- first complete, but rough version
+- multi-user private pools with audit capabilities: circuit and testing
+- groth16-prover with batch proof capability (useful for multi-user pools)
+- experiment with Rust-FFI-C++ for some isolated functionalities - here comparisons/benchmarking and CLI support to invoke that 
 
 ### Week 7 Sep - 13 Sep 2026
 
