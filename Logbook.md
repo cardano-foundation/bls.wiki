@@ -1,3 +1,8 @@
+### Week 21 Sep - 28 Sep 2026
+
+- e2e private pool with auditing working
+- aiken verifier handling batch proofs demonstrated
+
 ### Week 14 Sep - 20 Sep 2026
 
 - creating second blogpost content (practical groth16 and nova systems - optimizations and towards trustless system)- first complete, but rough version
