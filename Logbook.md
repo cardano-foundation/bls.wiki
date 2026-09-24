@@ -1,7 +1,12 @@
 ### Week 21 Sep - 28 Sep 2026
 
-- e2e private pool with auditing working
+- (selective-disclosure) Multi-User Batch Pool with Full Auditor Reveal
 - aiken verifier handling batch proofs demonstrated
+- (selective-disclosure) Revocable Predicate Proofs (Expiry + Revocation)
+- (selective-disclosure) Anonymous Delegation & Proxy Re-Encryption
+- (selective-disclosure) Recursive Proof Aggregation (Nova-Folded Batches)
+- enabling Verus-power formal verification to Rust code via nix flake
+- annotating r1sc and lagrange modules with Verus stuff
 
 ### Week 14 Sep - 20 Sep 2026
 
