@@ -7,6 +7,9 @@
 - (selective-disclosure) Recursive Proof Aggregation (Nova-Folded Batches)
 - enabling Verus-power formal verification to Rust code via nix flake
 - annotating r1sc and lagrange modules with Verus stuff
+- verifying QAP engine invariants with Verus
+- verifying FFI & parser safety with Verus
+- verifying circom adapter with Verus
 
 ### Week 14 Sep - 20 Sep 2026
 
