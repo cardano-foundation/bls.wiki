@@ -6,6 +6,7 @@
 - Jolt (RV64IMAC) is E2E: compile, preprocess, prove, verify; ~11.6 s, ~68.1 kB proof
 - Both "Aiken-equivalent" guests are ported Rust logic, not actual UPLC execution
 - UPLC artifact flow is only validated via the Aiken CLI
+- implement UPLC/CEK evaluator guest on real .flat + differential test
 
 ### Week 21 Sep - 28 Sep 2026
 
