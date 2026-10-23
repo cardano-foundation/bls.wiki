@@ -1,3 +1,12 @@
+### Week 18 Oct - 25 Oct 2026
+
+- comprehensive docs reorganization and polishing
+- Aiken hello_hash (SHA-256) is implemented and differential-tested against OpenVM and Jolt
+- OpenVM (RV32IM) is E2E: build, keygen, setup, prove app/stark, verify; ~658 s app prove, ~547 KiB proof
+- Jolt (RV64IMAC) is E2E: compile, preprocess, prove, verify; ~11.6 s, ~68.1 kB proof
+- Both "Aiken-equivalent" guests are ported Rust logic, not actual UPLC execution
+- UPLC artifact flow is only validated via the Aiken CLI
+
 ### Week 21 Sep - 28 Sep 2026
 
 - (selective-disclosure) Multi-User Batch Pool with Full Auditor Reveal
