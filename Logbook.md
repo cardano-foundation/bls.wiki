@@ -1,3 +1,10 @@
+### Week 26 Oct - 1 Nov 2026
+
+- BN254→BLS12-381 wrapping crate (zkVM/onchain) with tests/Verus/docs
+- Artifact generation tool + full Data arg support in OpenVM/Jolt guests
+- VRF/KDF e2e examples with encoders/runner/benchmarks
+- CI, expanded testing, Verus specs, docs
+
 ### Week 18 Oct - 25 Oct 2026
 
 - comprehensive docs reorganization and polishing
