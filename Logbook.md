@@ -1,3 +1,11 @@
+### Week 2 Nov - 8 Nov 2026
+
+- selective disclosure with dynamic auditors, that could be revoked and that could be more than 1
+  demonstrated for both groth16 and nova-slim
+- selective disclosure with full token life cycle ala CIP 113
+  demonstrated for both groth16 and nova-slim
+- overall docs revamp
+
 ### Week 26 Oct - 1 Nov 2026
 
 - BN254→BLS12-381 wrapping crate (zkVM/onchain) with tests/Verus/docs
