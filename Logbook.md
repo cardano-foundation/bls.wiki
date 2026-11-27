@@ -1,3 +1,9 @@
+### Weeks 15 Nov - 29 Nov 2026
+
+- selective disclosure with admin-mandated dynamic auditor privacy pool
+- selective disclosure with private token lifecycle inside
+- final touch for second blogpost about fundamentals of ZKP
+
 ### Week 2 Nov - 8 Nov 2026
 
 - selective disclosure with dynamic auditors, that could be revoked and that could be more than 1
