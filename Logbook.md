@@ -1,4 +1,4 @@
-### Weeks 30 Nov - 20 dec 2026
+### Weeks 30 Nov - 20 Dec 2026
 
 - embracing cargo-cryptolint (also in CI) and fix all suggestions
 - rephrasing, double-checking, polishing of the second ZKP tutorial covering groth16 optimizations, trusted-setup, nova and zkVMs
